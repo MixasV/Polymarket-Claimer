@@ -170,7 +170,7 @@ Template for environment variables. **Copy this file to `.env` and fill in your 
 
 ### Step 1: Get Builder API Credentials
 
-1. Apply for Polymarket Builder Program at: https://polymarket.com/builders
+1. Apply for Polymarket Builder Program at: https://polymarket.com/settings?tab=builder
 2. Once approved, you'll receive:
    - `BUILDER_API_KEY`
    - `BUILDER_SECRET`
@@ -401,7 +401,7 @@ nano .env
 **Cause:** Wrong API key, secret, or passphrase
 
 **Solution:**
-- Verify credentials at https://polymarket.com/builders
+- Verify credentials at https://polymarket.com/settings?tab=builder
 - Check for extra spaces or newlines in `.env`
 - Ensure you're approved for Builder Program
 
@@ -527,7 +527,7 @@ This software is provided as a **reference implementation** for educational purp
 ## 📚 Additional Resources
 
 - [Polymarket Documentation](https://docs.polymarket.com/)
-- [Polymarket Builder Program](https://polymarket.com/builders)
+- [Polymarket Builder Program](https://polymarket.com/settings?tab=builder)
 - [Relayer Client Docs](https://docs.polymarket.com/developers/builders/relayer-client)
 - [CTF Contract](https://polygonscan.com/address/0x4d97dcd97ec945f40cf65f87097ace5ea0476045)
 
