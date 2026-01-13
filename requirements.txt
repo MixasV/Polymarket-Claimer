@@ -1,0 +1,14 @@
+# Polymarket Claimer Dependencies
+
+# Web3 and Ethereum interaction
+web3>=6.0.0
+
+# Polymarket Builder libraries
+py-builder-relayer-client>=0.0.1
+py-builder-signing-sdk>=0.0.1
+
+# HTTP client
+requests>=2.31.0
+
+# Environment variable management (optional, if using python-dotenv)
+# python-dotenv>=1.0.0
